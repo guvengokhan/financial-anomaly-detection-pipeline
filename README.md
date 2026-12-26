@@ -69,6 +69,9 @@ Ensure you have Python 3.8 or higher installed.
 Run the main pipeline script:
 ```bash
 python financial_audit_pipeline.py
+```
+Launch the interactive Streamlit web dashboard:
+```bash
 streamlit run app.py
 ```
 
