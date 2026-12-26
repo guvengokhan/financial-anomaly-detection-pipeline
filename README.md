@@ -35,6 +35,7 @@ During testing, normalizing all currencies to **EUR** uncovered a hidden high-va
 ## Repository Structure
 
 ```text
+├── app.py                            # Interactive Streamlit web dashboard
 ├── financial_audit_pipeline.py       # Main Python script
 ├── financial_audit_pipeline.ipynb    # Jupyter/Colab notebook with execution outputs
 ├── anomaly_detection_chart.png       # Visual distribution of normal vs. flagged items
@@ -68,6 +69,7 @@ Ensure you have Python 3.8 or higher installed.
 Run the main pipeline script:
 ```bash
 python financial_audit_pipeline.py
+streamlit run app.py
 ```
 
 ---
@@ -77,3 +79,5 @@ python financial_audit_pipeline.py
 * **Pandas & NumPy:** Data manipulation, deduplication, FX mapping, and vendor-level median imputation.
 * **Matplotlib & Seaborn:** Automated visualization of transaction distributions and IQR thresholds.
 * **OpenPyXL:** Multi-sheet Excel report generation.
+* **Streamlit:** Interactive web dashboard for exploring anomalies and audit summaries.
+
