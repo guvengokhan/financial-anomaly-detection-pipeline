@@ -1,5 +1,6 @@
 # Financial Data Cleaning & Multi-Currency Anomaly Detection Pipeline
-[![Streamlit App](https://streamlit.io)](https://financial-anomaly-detection-pipeline-vrybczrmeeh2h8pkhwdvyb.streamlit.app/)
+[![Streamlit App](https://streamlit.io)](https://streamlit.app)
+
 
 An end-to-end automated data engineering and financial auditing pipeline built in Python. This project simulates messy enterprise ERP/accounting transactions, performs multi-step data cleaning, normalizes mixed currencies into a single base currency (**EUR**), detects statistical outliers using **IQR** and **Z-Score** methods, and generates audit-ready Excel/CSV reports and visualizations.
 
@@ -56,7 +57,7 @@ Ensure you have Python 3.8 or higher installed.
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/guvengokhan
    cd financial-anomaly-detection-pipeline
    ```
 2. Install the required dependencies:
