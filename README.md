@@ -56,7 +56,7 @@ Ensure you have Python 3.8 or higher installed.
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/guvengokhan/
+   git clone https://github.com/guvengokhan/financial-anomaly-detection-pipeline.git
    cd financial-anomaly-detection-pipeline
    ```
 2. Install the required dependencies:
